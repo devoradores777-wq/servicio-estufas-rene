@@ -20,4 +20,3 @@ En GitHub, abre `index.html`, pulsa el lápiz, cambia el texto y guarda con **Co
 
 ## Contacto configurado
 
-WhatsApp: +56 9 7677 6540
